@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:42:10.903Z",
+  "updatedAt": "2026-12-06T15:44:05.789Z",
   "quotes": [
     {
       "symbol": "NAB.AX",
@@ -7,7 +7,7 @@
       "price": 38.57,
       "changePct": -1.73,
       "currency": "AUD",
-      "asOf": "2026-12-05T15:42:10.903Z"
+      "asOf": "2026-12-06T15:44:05.789Z"
     },
     {
       "symbol": "WES.AX",
@@ -15,7 +15,7 @@
       "price": 79.23,
       "changePct": 1.93,
       "currency": "AUD",
-      "asOf": "2026-12-05T15:42:10.903Z"
+      "asOf": "2026-12-06T15:44:05.789Z"
     },
     {
       "symbol": "COL.AX",
@@ -23,14 +23,14 @@
       "price": 22.27,
       "changePct": -5.95,
       "currency": "AUD",
-      "asOf": "2026-12-05T15:42:10.903Z"
+      "asOf": "2026-12-06T15:44:05.789Z"
     }
   ],
   "property": {
     "address": "65 Truman St, South Kingsville VIC",
     "estimateAud": 920000,
     "sourceNote": "Illustrative estimate — replace via scripts/PROPERTY_VALUE_AUD or a valuation API.",
-    "asOf": "2026-12-05T15:42:10.903Z",
+    "asOf": "2026-12-06T15:44:05.789Z",
     "history90d": [
       {
         "date": "2026-02-11",
@@ -6214,12 +6214,12 @@
   },
   "sharePricePipeline": {
     "provider": "yahoo-finance-chart-v8",
-    "fetchedAt": "2026-12-05T15:42:10.903Z",
+    "fetchedAt": "2026-12-06T15:44:05.789Z",
     "watchlist": "scripts/config/finance-watchlist.json",
     "perSymbol": {
       "NAB.AX": {
         "yahoo": "NAB.AX",
-        "fetchedAt": "2026-12-05T15:42:10.903Z",
+        "fetchedAt": "2026-12-06T15:44:05.789Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
@@ -6227,7 +6227,7 @@
       },
       "WES.AX": {
         "yahoo": "WES.AX",
-        "fetchedAt": "2026-12-05T15:42:10.903Z",
+        "fetchedAt": "2026-12-06T15:44:05.789Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
@@ -6235,7 +6235,7 @@
       },
       "COL.AX": {
         "yahoo": "COL.AX",
-        "fetchedAt": "2026-12-05T15:42:10.903Z",
+        "fetchedAt": "2026-12-06T15:44:05.789Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
