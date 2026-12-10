@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-09T21:10:36.588Z",
+  "updatedAt": "2026-12-10T22:54:39.413Z",
   "quotes": [
     {
       "symbol": "NAB.AX",
       "name": "National Australia Bank Ltd",
-      "price": 38.3,
-      "changePct": 0.08,
+      "price": 38.01,
+      "changePct": 0.77,
       "currency": "AUD",
-      "asOf": "2026-12-09T21:10:36.588Z"
+      "asOf": "2026-12-10T22:54:39.413Z"
     },
     {
       "symbol": "WES.AX",
       "name": "Wesfarmers Limited",
-      "price": 75.33,
-      "changePct": 1.58,
+      "price": 74.88,
+      "changePct": 1.85,
       "currency": "AUD",
-      "asOf": "2026-12-09T21:10:36.588Z"
+      "asOf": "2026-12-10T22:54:39.413Z"
     },
     {
       "symbol": "COL.AX",
       "name": "Coles Group Ltd",
-      "price": 22.48,
-      "changePct": -2.98,
+      "price": 22.26,
+      "changePct": -3.55,
       "currency": "AUD",
-      "asOf": "2026-12-09T21:10:36.588Z"
+      "asOf": "2026-12-10T22:54:39.413Z"
     }
   ],
   "property": {
     "address": "65 Truman St, South Kingsville VIC",
     "estimateAud": 920000,
     "sourceNote": "Illustrative estimate — replace via scripts/PROPERTY_VALUE_AUD or a valuation API.",
-    "asOf": "2026-12-09T21:10:36.588Z",
+    "asOf": "2026-12-10T22:54:39.413Z",
     "history90d": [
       {
         "date": "2026-02-11",
@@ -1439,10 +1439,6 @@
   "history": {
     "NAB.AX": [
       {
-        "date": "2026-09-09",
-        "value": 38.27000045776367
-      },
-      {
         "date": "2026-09-10",
         "value": 37.720001220703125
       },
@@ -1704,14 +1700,14 @@
       },
       {
         "date": "2026-12-09",
-        "value": 38.29999923706055
+        "value": 38.0099983215332
+      },
+      {
+        "date": "2026-12-10",
+        "value": 38.0099983215332
       }
     ],
     "WES.AX": [
-      {
-        "date": "2026-09-09",
-        "value": 74.16000366210938
-      },
       {
         "date": "2026-09-10",
         "value": 73.5199966430664
@@ -1974,14 +1970,14 @@
       },
       {
         "date": "2026-12-09",
-        "value": 75.33000183105469
+        "value": 74.87999725341797
+      },
+      {
+        "date": "2026-12-10",
+        "value": 74.87999725341797
       }
     ],
     "COL.AX": [
-      {
-        "date": "2026-09-09",
-        "value": 23.170000076293945
-      },
       {
         "date": "2026-09-10",
         "value": 23.079999923706055
@@ -2244,17 +2240,17 @@
       },
       {
         "date": "2026-12-09",
-        "value": 22.479999542236328
+        "value": 22.260000228881836
+      },
+      {
+        "date": "2026-12-10",
+        "value": 22.260000228881836
       }
     ]
   },
   "history90d": {
     "NAB.AX": [
       {
-        "date": "2026-09-09",
-        "value": 38.27000045776367
-      },
-      {
         "date": "2026-09-10",
         "value": 37.720001220703125
       },
@@ -2516,14 +2512,14 @@
       },
       {
         "date": "2026-12-09",
-        "value": 38.29999923706055
+        "value": 38.0099983215332
+      },
+      {
+        "date": "2026-12-10",
+        "value": 38.0099983215332
       }
     ],
     "WES.AX": [
-      {
-        "date": "2026-09-09",
-        "value": 74.16000366210938
-      },
       {
         "date": "2026-09-10",
         "value": 73.5199966430664
@@ -2786,14 +2782,14 @@
       },
       {
         "date": "2026-12-09",
-        "value": 75.33000183105469
+        "value": 74.87999725341797
+      },
+      {
+        "date": "2026-12-10",
+        "value": 74.87999725341797
       }
     ],
     "COL.AX": [
-      {
-        "date": "2026-09-09",
-        "value": 23.170000076293945
-      },
       {
         "date": "2026-09-10",
         "value": 23.079999923706055
@@ -3056,7 +3052,11 @@
       },
       {
         "date": "2026-12-09",
-        "value": 22.479999542236328
+        "value": 22.260000228881836
+      },
+      {
+        "date": "2026-12-10",
+        "value": 22.260000228881836
       }
     ]
   },
@@ -4108,11 +4108,11 @@
       },
       {
         "date": "2026-12-06",
-        "value": 38.29999923706055
+        "value": 38.0099983215332
       },
       {
-        "date": "2026-12-09",
-        "value": 38.29999923706055
+        "date": "2026-12-10",
+        "value": 38.0099983215332
       }
     ],
     "WES.AX": [
@@ -5162,11 +5162,11 @@
       },
       {
         "date": "2026-12-06",
-        "value": 75.33000183105469
+        "value": 74.87999725341797
       },
       {
-        "date": "2026-12-09",
-        "value": 75.33000183105469
+        "date": "2026-12-10",
+        "value": 74.87999725341797
       }
     ],
     "COL.AX": [
@@ -6216,22 +6216,22 @@
       },
       {
         "date": "2026-12-06",
-        "value": 22.479999542236328
+        "value": 22.260000228881836
       },
       {
-        "date": "2026-12-09",
-        "value": 22.479999542236328
+        "date": "2026-12-10",
+        "value": 22.260000228881836
       }
     ]
   },
   "sharePricePipeline": {
     "provider": "yahoo-finance-chart-v8",
-    "fetchedAt": "2026-12-09T21:10:36.588Z",
+    "fetchedAt": "2026-12-10T22:54:39.413Z",
     "watchlist": "scripts/config/finance-watchlist.json",
     "perSymbol": {
       "NAB.AX": {
         "yahoo": "NAB.AX",
-        "fetchedAt": "2026-12-09T21:10:36.588Z",
+        "fetchedAt": "2026-12-10T22:54:39.413Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
@@ -6239,7 +6239,7 @@
       },
       "WES.AX": {
         "yahoo": "WES.AX",
-        "fetchedAt": "2026-12-09T21:10:36.588Z",
+        "fetchedAt": "2026-12-10T22:54:39.413Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
@@ -6247,7 +6247,7 @@
       },
       "COL.AX": {
         "yahoo": "COL.AX",
-        "fetchedAt": "2026-12-09T21:10:36.588Z",
+        "fetchedAt": "2026-12-10T22:54:39.413Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
