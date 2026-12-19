@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:53:34.741Z",
+  "updatedAt": "2026-12-19T12:19:43.734Z",
   "quotes": [
     {
       "symbol": "NAB.AX",
@@ -7,7 +7,7 @@
       "price": 34.55,
       "changePct": -10.19,
       "currency": "AUD",
-      "asOf": "2026-12-18T12:53:34.741Z"
+      "asOf": "2026-12-19T12:19:43.734Z"
     },
     {
       "symbol": "WES.AX",
@@ -15,7 +15,7 @@
       "price": 73.34,
       "changePct": 0.42,
       "currency": "AUD",
-      "asOf": "2026-12-18T12:53:34.741Z"
+      "asOf": "2026-12-19T12:19:43.734Z"
     },
     {
       "symbol": "COL.AX",
@@ -23,14 +23,14 @@
       "price": 23.31,
       "changePct": 0.82,
       "currency": "AUD",
-      "asOf": "2026-12-18T12:53:34.741Z"
+      "asOf": "2026-12-19T12:19:43.734Z"
     }
   ],
   "property": {
     "address": "65 Truman St, South Kingsville VIC",
     "estimateAud": 920000,
     "sourceNote": "Illustrative estimate — replace via scripts/PROPERTY_VALUE_AUD or a valuation API.",
-    "asOf": "2026-12-18T12:53:34.741Z",
+    "asOf": "2026-12-19T12:19:43.734Z",
     "history90d": [
       {
         "date": "2026-02-11",
@@ -1699,6 +1699,10 @@
         "value": 34.38999938964844
       },
       {
+        "date": "2026-12-17",
+        "value": 34.54999923706055
+      },
+      {
         "date": "2026-12-18",
         "value": 34.54999923706055
       }
@@ -1965,6 +1969,10 @@
         "value": 72.63999938964844
       },
       {
+        "date": "2026-12-17",
+        "value": 73.33999633789062
+      },
+      {
         "date": "2026-12-18",
         "value": 73.33999633789062
       }
@@ -2229,6 +2237,10 @@
       {
         "date": "2026-12-16",
         "value": 23.469999313354492
+      },
+      {
+        "date": "2026-12-17",
+        "value": 23.309999465942383
       },
       {
         "date": "2026-12-18",
@@ -2499,6 +2511,10 @@
         "value": 34.38999938964844
       },
       {
+        "date": "2026-12-17",
+        "value": 34.54999923706055
+      },
+      {
         "date": "2026-12-18",
         "value": 34.54999923706055
       }
@@ -2765,6 +2781,10 @@
         "value": 72.63999938964844
       },
       {
+        "date": "2026-12-17",
+        "value": 73.33999633789062
+      },
+      {
         "date": "2026-12-18",
         "value": 73.33999633789062
       }
@@ -3029,6 +3049,10 @@
       {
         "date": "2026-12-16",
         "value": 23.469999313354492
+      },
+      {
+        "date": "2026-12-17",
+        "value": 23.309999465942383
       },
       {
         "date": "2026-12-18",
@@ -4080,7 +4104,7 @@
       },
       {
         "date": "2026-12-13",
-        "value": 34.38999938964844
+        "value": 34.54999923706055
       },
       {
         "date": "2026-12-18",
@@ -5130,7 +5154,7 @@
       },
       {
         "date": "2026-12-13",
-        "value": 72.63999938964844
+        "value": 73.33999633789062
       },
       {
         "date": "2026-12-18",
@@ -6180,7 +6204,7 @@
       },
       {
         "date": "2026-12-13",
-        "value": 23.469999313354492
+        "value": 23.309999465942383
       },
       {
         "date": "2026-12-18",
@@ -6190,12 +6214,12 @@
   },
   "sharePricePipeline": {
     "provider": "yahoo-finance-chart-v8",
-    "fetchedAt": "2026-12-18T12:53:34.741Z",
+    "fetchedAt": "2026-12-19T12:19:43.734Z",
     "watchlist": "scripts/config/finance-watchlist.json",
     "perSymbol": {
       "NAB.AX": {
         "yahoo": "NAB.AX",
-        "fetchedAt": "2026-12-18T12:53:34.741Z",
+        "fetchedAt": "2026-12-19T12:19:43.734Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
@@ -6203,7 +6227,7 @@
       },
       "WES.AX": {
         "yahoo": "WES.AX",
-        "fetchedAt": "2026-12-18T12:53:34.741Z",
+        "fetchedAt": "2026-12-19T12:19:43.734Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
@@ -6211,7 +6235,7 @@
       },
       "COL.AX": {
         "yahoo": "COL.AX",
-        "fetchedAt": "2026-12-18T12:53:34.741Z",
+        "fetchedAt": "2026-12-19T12:19:43.734Z",
         "quoteOk": true,
         "history90dOk": true,
         "history5yOk": true,
